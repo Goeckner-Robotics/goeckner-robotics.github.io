@@ -91,3 +91,17 @@
     border-left: .25em solid $secondary;
   }
 }
+
+.content .about-photo {
+  float: right;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 0 20px 30px;
+  @media (max-width: 575px) {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+  }
+}

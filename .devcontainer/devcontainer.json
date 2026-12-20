@@ -1,0 +1,24 @@
+{
+  "name": "Goeckner Robotics site (Jekyll)",
+  // Ruby 3.1 matches the version used by .github/workflows/jekyll.yml.
+  "image": "mcr.microsoft.com/devcontainers/ruby:1-3.1-bookworm",
+
+  "postCreateCommand": "bundle install",
+
+  // 4000: Jekyll dev server. 35729: LiveReload.
+  "forwardPorts": [4000, 35729],
+  "portsAttributes": {
+    "4000": { "label": "Jekyll", "onAutoForward": "openBrowser" },
+    "35729": { "label": "LiveReload", "onAutoForward": "silent" }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "stylelint.vscode-stylelint",
+        "Shopify.ruby-lsp"
+      ]
+    }
+  }
+}

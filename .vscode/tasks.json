@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Serve site",
+      "type": "shell",
+      // --host 0.0.0.0 so the forwarded port reaches the server inside the container.
+      // --force_polling because file-change events don't cross the Windows bind mount.
+      "command": "bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}

@@ -1,14 +1,13 @@
 baseurl: '/'
 permalink: pretty
 title: 'Goeckner Robotics Consulting LLC'
+description: 'Engineering consulting for multi-agent robotic systems: swarm behavior, robot networking, ROS and ROS 2 software, machine learning, and field engineering.'
+url: 'https://goeckner-robotics.github.io'
 
 logo:
   mobile: "images/logo/logo-mobile.svg"
   mobile_height: "32px"
   mobile_width: "32px"
-  desktop: "images/logo/logo.svg"
-  desktop_height: "32px"
-  desktop_width: "120px"
 
 home: 
   limit_services: 6

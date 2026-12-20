@@ -1,8 +1,11 @@
 .logo {
   display: none;
   @include media-breakpoint-up(sm) {
-    display: block;
+    display: flex;
   }
+  // Fill the header's full height, cancelling its 10px vertical padding.
+  align-self: stretch;
+  margin: -10px 0;
   img {
     max-width: unset;
   }
@@ -10,6 +13,31 @@
     display: block;
     width: 100%;
     height: 100%;
+  }
+  // Matches .footer .footer-title
+  .logo-text {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: auto;
+    height: auto;
+    padding: 0 1.5rem 0 0;
+    background: $footer-background-color;
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-family: $font-family-heading;
+    font-weight: bold;
+    text-decoration: none;
+    // Extend the red to the left edge of the screen.
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 100%;
+      width: 100vw;
+      background: inherit;
+    }
   }
 }
 .logo-mobile {
