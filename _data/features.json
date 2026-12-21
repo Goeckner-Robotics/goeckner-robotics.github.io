@@ -1,27 +1,24 @@
 [
   {
-    "title": "Field Experience",
-    "description": "Anthony worked on Northrop Grumman's 250-vehicle swarm for DARPA OFFSET, including extensive field experimentation with real robots in real environments.",
+    "title": "Logistics",
     "image": {
-      "url": "images/features/noun_The Process_1885341.svg",
+      "url": "images/features/warehouse.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Research Depth",
-    "description": "A Ph.D. in computer engineering from Northwestern focused on resilient multi-agent systems, with work published at IROS and in IEEE Robotics and Automation Letters.",
+    "title": "Manufacturing",
     "image": {
-      "url": "images/features/noun_3d modeling_1885342.svg",
+      "url": "images/features/factory.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Aerospace & Safety-Critical Experience",
-    "description": "Past roles at NASA JPL on the Mars 2020 mission, at GE Aviation, and at Northrop Grumman on the CH-53K IRCM program.",
+    "title": "Defense",
     "image": {
-      "url": "images/features/noun_branding_1885335.svg",
+      "url": "images/features/shield.svg",
       "width": 80,
       "height": 80
     }

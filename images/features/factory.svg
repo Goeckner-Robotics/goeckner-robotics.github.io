@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- chimney -->
+  <path d="M20 76V26h10v26"/>
+  <!-- smoke -->
+  <path d="M25 20c0-4 4-4 4-8s4-4 6-2" stroke-width="1.5"/>
+  <!-- sawtooth body -->
+  <path d="M20 76h62V44L66 54V44L50 54V44L30 54"/>
+  <!-- windows -->
+  <rect x="34" y="60" width="8" height="6"/>
+  <rect x="48" y="60" width="8" height="6"/>
+  <rect x="62" y="60" width="8" height="6"/>
+  <!-- door -->
+  <path d="M74 76v-8h6"/>
+  <!-- ground -->
+  <path d="M10 80h80" stroke-width="1.5"/>
+  <path d="M30 84h20M54 84h4M62 84h3" stroke-width="1.2"/>
+</svg>

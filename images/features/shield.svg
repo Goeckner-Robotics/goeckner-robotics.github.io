@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- outer shield -->
+  <path d="M50 16l26 9v18c0 17-11 28-26 34-15-6-26-17-26-34V25z"/>
+  <!-- inner shield -->
+  <path d="M50 23l19 6.5V43c0 12.5-8 21-19 26-11-5-19-13.5-19-26V29.5z" stroke-width="1.5"/>
+  <!-- star -->
+  <path d="M50 33l3.5 7.2 7.9 1.1-5.7 5.6 1.3 7.9L50 51.1l-7 3.7 1.3-7.9-5.7-5.6 7.9-1.1z"/>
+  <!-- ground -->
+  <path d="M10 81h80" stroke-width="1.5"/>
+  <path d="M30 85h20M54 85h4M62 85h3" stroke-width="1.2"/>
+</svg>
